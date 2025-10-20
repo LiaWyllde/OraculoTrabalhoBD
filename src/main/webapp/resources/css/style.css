@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Kode+Mono:wght@400..700&display=swap"');
+
+body {
+    font-family: 'Kode Mono', serif !important;
+}
+
+.rosa-backgroud {
+    background: #EFCDE6;
+
+}
+
+.botao-rosa {
+    --bs-btn-bg: #EFCDE6;
+    --bs-btn-hover-bg: #F1D4E9;
+}
+
+.footer {
+    position: sticky;
+    bottom: 0;
+    width: 100%;
+}
+
+.botao-oraculo {
+    --bs-btn-bg: #AF809B;
+    --bs-btn-hover-bg: #C7A6B9;
+}
